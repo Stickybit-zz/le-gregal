@@ -9,6 +9,7 @@ leaflet: true
 bodyClass: page-post
 eleventyComputed:
   title: "{{ post.title | safe }}"
+  seoTitle: "{{ seoTitles[post.slug] | safe }}"
   description: "{{ post | postDescription | safe }}"
   noindex: "{{ post | isThin }}"
   ogImage: "{{ postThumbnails[post.slug] }}"
