@@ -24,9 +24,8 @@ pagination:
 
 <div class="photo-grid">
   {% for photo in pagePhotos %}
-  {% set photoFile = photo | lower | replace("album/", "") %}
   <a href="{{ ('/photos/' + photo) | url }}" class="photo-thumb" target="_blank" rel="noopener">
-    <img src="{{ ('/thumbs/' + photo) | url }}" alt="{{ photoAlts[photoFile] or "Photo du voyage en voilier du Grégal, 2008-2009" }}" loading="lazy">
+    <img src="{{ ('/thumbs/' + photo) | url }}" alt="{{ photoAlts[photo] or "Photo du voyage en voilier du Grégal, 2008-2009" }}" loading="lazy">
   </a>
   {% endfor %}
 </div>
