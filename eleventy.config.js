@@ -1,6 +1,7 @@
 import { readFileSync } from "fs";
 import { fileURLToPath } from "url";
 import { dirname, join } from "path";
+import { excerpt, isThin, postDescription, withImageAlts } from "./lib/seo.js";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
@@ -61,10 +62,12 @@ export default function (eleventyConfig) {
   });
 
   // Tronque un texte en supprimant les balises HTML
-  eleventyConfig.addFilter("excerpt", (html, length = 200) => {
-    const text = html.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
-    return text.length > length ? text.slice(0, length) + "…" : text;
-  });
+  eleventyConfig.addFilter("excerpt", excerpt);
+
+  // SEO des billets (voir lib/seo.js)
+  eleventyConfig.addFilter("isThin", isThin);
+  eleventyConfig.addFilter("postDescription", postDescription);
+  eleventyConfig.addFilter("withImageAlts", withImageAlts);
 
   // Slug depuis un titre (pour ancres)
   eleventyConfig.addFilter("slugify", (str) => {

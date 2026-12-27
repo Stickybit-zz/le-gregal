@@ -1,0 +1,12 @@
+---
+# Anciennes URL Blogger des billets : /2008/06/titre.html → /2008/06/titre/
+pagination:
+  data: posts
+  size: 1
+  alias: post
+permalink: "/{{ post.slug }}.html"
+layout: redirect.njk
+eleventyExcludeFromCollections: true
+eleventyComputed:
+  redirectTo: "/{{ post.slug }}/"
+---

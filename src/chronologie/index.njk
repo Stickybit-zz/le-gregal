@@ -49,7 +49,7 @@ bodyClass: page-chronologie
 
   {% if postMonth != currentMonth %}
     {% if currentMonth != "" %}</ul></li>{% endif %}
-    <li class="timeline-month">
+    <li class="timeline-month" id="{{ post.published.slice(0, 7) }}">
       <h3 class="month-label">{{ postMonth }}</h3>
       <ul class="month-posts">
     {% set currentMonth = postMonth %}

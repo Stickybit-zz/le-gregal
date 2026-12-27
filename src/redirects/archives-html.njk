@@ -1,0 +1,12 @@
+---
+# Ancienne forme des archives Blogger : /2008_10_01_archive.html
+pagination:
+  data: blogMonths
+  size: 1
+  alias: month
+permalink: "/{{ month | replace('-', '_') }}_01_archive.html"
+layout: redirect.njk
+eleventyExcludeFromCollections: true
+eleventyComputed:
+  redirectTo: "/chronologie/#{{ month }}"
+---

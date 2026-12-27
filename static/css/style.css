@@ -590,7 +590,7 @@ main {
   border-left: 4px solid var(--sea-light);
 }
 .year-posts { list-style: none; }
-.timeline-month { margin-bottom: 1rem; }
+.timeline-month { margin-bottom: 1rem; scroll-margin-top: calc(var(--header-h) + 1rem); }
 .month-label {
   font-family: var(--font-ui);
   font-size: .85rem;

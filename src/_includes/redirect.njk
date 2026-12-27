@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Redirection — Le Grégal</title>
+  <link rel="canonical" href="{{ site.url }}{{ redirectTo | replace(r/#.*/, '') }}">
+  <meta http-equiv="refresh" content="0; url={{ redirectTo }}">
+</head>
+<body>
+  <p>Cette page a déménagé : <a href="{{ redirectTo }}">{{ site.url }}{{ redirectTo }}</a></p>
+</body>
+</html>

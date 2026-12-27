@@ -1,0 +1,12 @@
+---
+# Archives mensuelles Blogger : /2008/10/ → /chronologie/#2008-10
+pagination:
+  data: blogMonths
+  size: 1
+  alias: month
+permalink: "/{{ month | replace('-', '/') }}/index.html"
+layout: redirect.njk
+eleventyExcludeFromCollections: true
+eleventyComputed:
+  redirectTo: "/chronologie/#{{ month }}"
+---
